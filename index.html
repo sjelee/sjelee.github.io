@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SeungJe Lee · UNIST</title>
+<meta name="description" content="SeungJe Lee, combined M.S./Ph.D. student in Electrical Engineering at UNIST, Circuits and Systems Design Lab.">
+<meta property="og:title" content="SeungJe Lee · UNIST">
+<meta property="og:description" content="Combined M.S./Ph.D. student, Electrical Engineering, UNIST · Circuits and Systems Design Lab.">
+<meta property="og:url" content="https://sjelee.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%231F3A34'/%3E%3Cpath d='M3 12h5l2-6 4 12 2-6h5' fill='none' stroke='%23F0B27A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Noto+Sans+KR:wght@500&display=swap">
+<style>
+  /* ✏️ 색상: --main(짙은 색)과 --accent(포인트 색)만 바꾸면 전체가 바뀝니다 */
+  :root {
+    --main: #1F3A34;
+    --main-hover: #2B4F47;
+    --accent: #C8722E;
+    --accent-text: #985118;
+    --accent-soft: #FBF0E6;
+    --text: #3C4240;
+    --muted: #5D6663;
+    --line: #E1E6E4;
+    --soft: #F5F7F6;
+    --bg: #FFFFFF;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Barlow', 'Noto Sans KR', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 17px; line-height: 1.55; }
+  .wrap { max-width: 600px; margin: 0 auto; padding: 40px 22px 56px; }
+
+  .brand { display: flex; align-items: center; gap: 10px; color: var(--main); font-weight: 600; font-size: 14px; letter-spacing: .4px; }
+  .brand svg { width: 26px; height: 18px; flex: none; color: var(--accent); }
+
+  h1 { margin: 30px 0 0; color: var(--main); font-size: 36px; line-height: 1.15; font-weight: 600; }
+  .kr { font-family: 'Noto Sans KR', sans-serif; font-weight: 500; font-size: 16px; color: var(--muted); letter-spacing: 2px; margin-left: 4px; white-space: nowrap; }
+  .cited { margin: 6px 0 0; font-size: 14px; color: var(--muted); }
+  .role { margin: 18px 0 0; }
+  .role strong { color: var(--main); font-weight: 600; }
+  .topics { margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
+  .topics li { font-size: 14px; font-weight: 600; color: var(--accent-text); background: var(--accent-soft); border-radius: 6px; padding: 5px 12px; }
+
+  h2 { margin: 40px 0 12px; font-size: 18px; font-weight: 600; color: var(--main); }
+  .links { display: grid; gap: 10px; }
+  .link { display: flex; align-items: center; gap: 14px; min-height: 60px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 10px; color: var(--main); text-decoration: none; background: var(--bg); transition: border-color .15s, background .15s; }
+  .link:hover, .link:focus-visible { border-color: var(--accent); background: var(--soft); }
+  .link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .ico { width: 36px; height: 36px; flex: none; border-radius: 8px; background: var(--soft); display: grid; place-items: center; }
+  .ico svg { width: 19px; height: 19px; }
+  .txt { display: flex; flex-direction: column; min-width: 0; }
+  .label { font-weight: 600; line-height: 1.25; }
+  .sub { font-size: 14px; color: var(--muted); line-height: 1.3; overflow-wrap: anywhere; }
+  .link.primary { background: var(--main); border-color: var(--main); color: #fff; }
+  .link.primary .ico { background: rgba(255,255,255,.12); }
+  .link.primary .sub { color: #CBD8D4; }
+  .link.primary:hover, .link.primary:focus-visible { background: var(--main-hover); }
+
+  .pubs { margin: 0; padding: 0; list-style: none; display: grid; gap: 18px; }
+  .pubs .t { color: var(--main); font-weight: 600; line-height: 1.35; }
+  .pubs .a, .pubs .v { font-size: 15px; color: var(--muted); }
+  .pubs .me { color: var(--text); font-weight: 600; }
+  .pubs a { color: var(--accent-text); font-size: 15px; font-weight: 600; }
+
+  footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <div class="brand">
+    <svg viewBox="0 0 26 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 9h6l3-7 5 14 3-7h7"/></svg>
+    <span>UNIST · Circuits and Systems Design Lab.</span>
+  </div>
+
+  <!-- ✏️ 이름·소속 -->
+  <h1>SeungJe Lee <span class="kr" lang="ko">이승제</span></h1>
+  <p class="cited">Cited as Seungje Lee</p>
+  <p class="role"><strong>Combined M.S./Ph.D. Student</strong>, Electrical Engineering<br>Ulsan National Institute of Science and Technology (UNIST)</p>
+
+  <!-- ✏️ 연구 키워드: <li> 줄을 추가·삭제하세요 -->
+  <ul class="topics" aria-label="Research interests">
+    <li>Mixed-Signal IC Design</li>
+    <li>Neuromorphic Hardware</li>
+  </ul>
+
+  <h2>Links</h2>
+  <div class="links">
+
+    <a class="link primary" href="mailto:tmdwp324@unist.ac.kr">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+      <span class="txt"><span class="label">Email</span><span class="sub">tmdwp324@unist.ac.kr</span></span>
+    </a>
+
+    <!-- ✏️ Google Scholar: 프로필이 생기면 "여기에-ID"를 바꾸고 이 주석의 시작·끝 기호를 지우세요
+    <a class="link" href="https://scholar.google.com/citations?user=여기에-ID">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></span>
+      <span class="txt"><span class="label">Google Scholar</span><span class="sub">Publications &amp; citations</span></span>
+    </a>
+    -->
+
+    <a class="link" href="https://orcid.org/0009-0006-8627-0379">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 10v7M9 7v.01M13 10v7h1.5a3.5 3.5 0 000-7z"/></svg></span>
+      <span class="txt"><span class="label">ORCID</span><span class="sub">0009-0006-8627-0379</span></span>
+    </a>
+
+    <a class="link" href="https://www.linkedin.com/in/seungje-lee-097b60454/">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7"/></svg></span>
+      <span class="txt"><span class="label">LinkedIn</span><span class="sub">linkedin.com/in/seungje-lee-097b60454</span></span>
+    </a>
+
+    <!-- ✏️ CV: cv.pdf를 저장소에 올린 뒤 이 주석의 시작·끝 기호를 지우세요
+    <a class="link" href="cv.pdf">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>
+      <span class="txt"><span class="label">CV</span><span class="sub">PDF</span></span>
+    </a>
+    -->
+
+    <a class="link" href="seungjelee.vcf" download>
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="3.5"/><path d="M3 19c.8-3 3.2-4.5 6-4.5s5.2 1.5 6 4.5M18 8v6M15 11h6"/></svg></span>
+      <span class="txt"><span class="label">Save contact</span><span class="sub">Add to your phone (vCard)</span></span>
+    </a>
+
+    <a class="link" href="https://csdl.unist.ac.kr">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6"/></svg></span>
+      <span class="txt"><span class="label">Lab website</span><span class="sub">Circuits and Systems Design Lab.</span></span>
+    </a>
+
+  </div>
+
+  <!-- ✏️ 대표 논문: 논문이 나오면 내용을 채우고 이 주석의 시작·끝 기호를 지우세요
+  <h2>Selected Publications</h2>
+  <ol class="pubs">
+    <li>
+      <div class="t">논문 제목</div>
+      <div class="a"><span class="me">Seungje Lee</span>, B. Author</div>
+      <div class="v">학회/저널 이름, 연도</div>
+      <a href="https://doi.org/여기에-DOI">DOI</a>
+    </li>
+  </ol>
+  -->
+
+  <footer>© 2026 SeungJe Lee</footer>
+
+</main>
+</body>
+</html>
